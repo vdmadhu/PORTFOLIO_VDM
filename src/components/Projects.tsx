@@ -11,25 +11,25 @@ const projects = [
   {
     title: "AI Resume Screening & Ranking",
     desc: "Designed an AI system to screen and rank resumes based on job requirements, improving hiring efficiency.",
-    tags: ["NLP", "React", "Flask", "Scikit-Learn"],
+    tags: ["AI", "ML", "Hiring", "NLP", "React", "Flask", "Scikit-Learn"],
     links: { github: "#", demo: "#", arch: "#" }
   },
   {
     title: "Dominant Color Analysis from Image",
     desc: "Applied K-means clustering to extract meaningful color palettes from images - a surprisingly practical tool for e-commerce cataloguing and design workflows.",
-    tags: ["Computer Vision", "Python", "OpenCV"],
+    tags: ["Clustering", "Image Processing", "Computer Vision", "Python", "OpenCV"],
     links: { github: "#", demo: "#" }
   },
   {
     title: "CRAE (Climate Agricultural Enhancement)",
     desc: "A climate-resilient solution aimed at boosting agricultural productivity using environmental data and predictive modeling.",
-    tags: ["ML", "IoT", "Data Science"],
+    tags: ["Climate", "Agriculture", "ML", "IoT", "Data Science"],
     links: { research: "#", github: "#", presentation: "#" }
   },
   {
     title: "GeoRescue Drone (GRD)",
     desc: "Rescue-focused drone system designed for rapid location and assistance in disaster scenarios using real-time spatial analysis.",
-    tags: ["Robotics", "AI", "Embedded", "Geospatial"],
+    tags: ["Disaster Response", "Robotics", "AI", "Embedded", "Geospatial"],
     links: { research: "#", arch: "#", doc: "#" }
   }
 ];
